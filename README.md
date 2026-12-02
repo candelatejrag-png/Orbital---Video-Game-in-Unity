@@ -9,7 +9,7 @@ Work in progress. We will be developing the game over the Christmas break.
 
 In the meantime, you can read our architecture and project plan in
 [`Architecture_Design_Nacar.pdf`](Architecture_Design_Nacar.pdf). It includes the game rules,
-the UML diagrams, the design patterns we use and the user stories.
+the UML diagrams, the design patterns we use and the user stories. You can find the full project on GitHub: [Orbital – Video Game in Unity](https://github.com/candelatejrag-png/Orbital---Video-Game-in-Unity).
 
 ## A note on the document
 
