@@ -18,7 +18,7 @@ The game idea, rules, architecture and design decisions are our own.
 
 ## Team
 
-- Gabriela Romero Martin
+- Gabriela Romero Martín
 - Candela Tejedo Raga
 
 ## Course
